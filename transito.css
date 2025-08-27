@@ -1,0 +1,192 @@
+.logo{
+    width: 50%;
+    
+}
+
+.logo img {
+    width: 10%;
+}
+
+.pagina{
+    display: flex;
+}
+
+.pagina li {
+    display: inline;
+    border-right: 2px solid black;
+}
+
+.pagina a{
+    text-decoration: none;
+    color: black;
+}
+
+.menu{
+    width: 70%;
+    text-align: center;
+    font-size: 150%;
+}
+
+.placa img{
+
+    width: 100%;
+    height: 55vh;
+}
+
+.rodape {
+  background-color: #333;
+  color: white;
+  display: flex;
+  justify-content: space-around;
+  padding: 20px;
+}
+
+.secao1 {
+  background-color: #fafafa;
+  padding: 40px;
+}
+.secao2 {
+  background-color: #e0e0e0;
+  padding: 40px;
+}
+
+.servicos {
+  list-style: none;
+  padding: 0;
+}
+.servicos li {
+  padding: 10px;
+  border-bottom: 1px solid #ddd;
+}
+
+.h2 {
+  text-transform:none;
+  letter-spacing: 1.5px;
+  font-weight:normal;
+  color: #333;
+  font-size: 140%;
+  text-align: justify;
+}
+
+.contato {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 400px;
+}
+.contato input, .contato textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+.contato button {
+  padding: 10px;
+  background-color: #333;
+  color: white;
+  border: none;
+}
+
+.h1{
+  text-align: center;
+}
+
+.textoTransparencia img{
+  width: 50%;
+  display: block;
+  margin-bottom: 2%;
+  margin-left: 23%;
+}
+
+.textoTransparencia{
+  margin-top:5%;
+  width: 70%;
+  margin-left: 15%;
+  letter-spacing: 1.5px;
+  color: #333;
+  font-size: 190%;
+  text-align: justify;
+  margin-bottom: 2%;
+ 
+}
+
+.centraliza{
+  text-align: center;
+}
+
+@media (max-width:760px) {
+  .logo{
+    background-color: rgb(255, 94, 0);
+    width: 66.8%;
+    padding-left: 33%;
+    
+  }
+  .pagina{
+    display: block;
+  }
+.logo img {
+    width: 40%;
+}  
+.pagina{
+  background-color:rgb(220, 228, 198);
+  width: 100%;
+}
+
+.pagina li {
+    display: block;
+    border-right: 0px;
+}
+.menu{
+    text-align: center;
+    font-size: 130%;
+    width: 85%;
+    
+}
+.placa img{
+
+    width: 100%;
+    height: 55vh;
+    display: none;
+}
+.secao1 {
+  background-color: #fafafa;
+  padding: 5%;
+}
+.secao2 {
+  background-color: #e0e0e0;
+  padding: 5%;
+}
+
+.rodape {
+  background-color: #333;
+  color: rgb(243, 225, 225);
+  display: block;
+  justify-content: space-around;
+  padding: 5%;
+  width: 90%;
+  text-align: center;
+}
+.contato {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+}
+
+.veiculo{
+  background-color: rgb(139, 133, 132);
+    width: 66.8%;
+    padding-left: 33%;
+
+.centraliza{
+  
+}
+  
+}
+
+}
+
+
+
+
+
+
+}
